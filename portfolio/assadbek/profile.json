@@ -1,0 +1,15 @@
+{
+  "name": "Assadbek",
+  "class": "1 курс магистрант",
+  "about": "Играть, спать",
+  "avatar": "avatar.png",
+  "skills": ["Python", "Scratch", "LEGO"],
+  "projects": [
+    {
+      "title": "Учись играя",
+      "description": "Интреактивная игры где студенты учиться играя",
+      "link": "ges-it-kurs.webb.app",
+      "image": ""
+    }
+  ]
+}
