@@ -5,6 +5,13 @@ beginner students (age ~12–17) who "vibe-code" with AI tools. The teacher sets
 the rules below; students do the work. Explanations to the student should be
 in **Russian**, short and simple. Code comments: Russian or English.
 
+The students are **complete beginners**: they may not know git, the terminal or
+what JSON is. Explain each step in plain words, give exact clicks/commands, and
+never assume they will fix things on their own. Beginner guides live in
+`docs/` (`1-start.md` account, `2-portfolio.md` browser-only flow,
+`3-na-kompyutere.md` GitHub Desktop + local preview) — point students there
+instead of inventing a different workflow.
+
 ## Golden rules (do not break)
 
 1. **Touch only what the student's task needs.** A student adding a portfolio
@@ -79,7 +86,7 @@ Issue that asks for it.
 
 ```bash
 node scripts/build-list.mjs
-python3 -m http.server 8000     # open http://localhost:8000
+python -m http.server 8000      # (python3 on Mac/Linux) open http://localhost:8000
 ```
 
 Opening `index.html` by double-click does not work (`fetch` is blocked on
