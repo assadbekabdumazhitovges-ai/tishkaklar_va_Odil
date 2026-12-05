@@ -44,7 +44,10 @@ for (const id of readdirSync(DIR).sort()) {
 
 if (errors.length) {
   console.error("❌ Нашлись ошибки:\n- " + errors.join("\n- "));
-  process.exit(1);
+  // При проверке Pull Request — ошибка. При публикации сайта сломанные
+  // портфолио просто пропускаются, чтобы чужая ошибка не ломала весь сайт.
+  if (checkOnly) process.exit(1);
+  console.error("⚠️ Эти портфолио пропущены, остальной сайт публикуется.");
 }
 if (!checkOnly) writeFileSync(join(DIR, "list.json"), JSON.stringify(list, null, 2) + "\n");
 console.log(`✅ Портфолио: ${list.length}${checkOnly ? " (проверка)" : " → portfolio/list.json"}`);
